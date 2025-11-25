@@ -1,0 +1,46 @@
+{"Body":{"stkCallback":{"MerchantRequestID":"37fd-4281-9235-3960f80e945a4976","CheckoutRequestID":"ws_CO_25112025000547179742839094","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKPODB4B90"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251125000555},{"Name":"PhoneNumber","Value":254742839094}]}}}}{"Body":{"stkCallback":{"MerchantRequestID":"1cea-43ce-b947-9b5d7ba7fb8e5195","CheckoutRequestID":"ws_CO_25112025001054653742839094","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKPODB49SB"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251125001101},{"Name":"PhoneNumber","Value":254742839094}]}}}}
+
+
+
+{"Body":{"stkCallback":{"MerchantRequestID":"f274-4210-9097-da3299b98dac1898","CheckoutRequestID":"ws_CO_25112025001841081742839094","ResultCode":2001,"ResultDesc":"The initiator information is invalid."}}}
+
+
+
+
+
+
+
+
+
+
+
+Empty callback received
+
+
+
+Empty callback received
+
+{"Body":{"stkCallback":{"MerchantRequestID":"f274-4210-9097-da3299b98dac2183","CheckoutRequestID":"ws_CO_25112025003655337742839094","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKPODB49U8"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251125003701},{"Name":"PhoneNumber","Value":254742839094}]}}}}
+
+
+
+Empty callback received
+
+{"Body":{"stkCallback":{"MerchantRequestID":"47bf-4fb0-8f1d-0bc74d8bb44012842","CheckoutRequestID":"ws_CO_25112025005118700742839094","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKPODB48CQ"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251125005126},{"Name":"PhoneNumber","Value":254742839094}]}}}}
+
+
+
+Empty callback received
+
+{"Body":{"stkCallback":{"MerchantRequestID":"f274-4210-9097-da3299b98dac2386","CheckoutRequestID":"ws_CO_25112025005551424742839094","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKPODB45CR"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251125005558},{"Name":"PhoneNumber","Value":254742839094}]}}}}
+
+{"Body":{"stkCallback":{"MerchantRequestID":"47bf-4fb0-8f1d-0bc74d8bb44012906","CheckoutRequestID":"ws_CO_25112025005839724742839094","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKPODB49VV"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251125005848},{"Name":"PhoneNumber","Value":254742839094}]}}}}
+
+{"Body":{"stkCallback":{"MerchantRequestID":"f274-4210-9097-da3299b98dac2470","CheckoutRequestID":"ws_CO_25112025010250190742839094","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKPODB4CSP"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251125010258},{"Name":"PhoneNumber","Value":254742839094}]}}}}
+
+{"Body":{"stkCallback":{"MerchantRequestID":"1cea-43ce-b947-9b5d7ba7fb8e5887","CheckoutRequestID":"ws_CO_25112025010419229742839094","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKPODB45DP"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251125010427},{"Name":"PhoneNumber","Value":254742839094}]}}}}
+
+{"Body":{"stkCallback":{"MerchantRequestID":"f274-4210-9097-da3299b98dac2513","CheckoutRequestID":"ws_CO_25112025010546154742839094","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKPODB4BDP"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251125010554},{"Name":"PhoneNumber","Value":254742839094}]}}}}
+
+{"Body":{"stkCallback":{"MerchantRequestID":"f274-4210-9097-da3299b98dac2542","CheckoutRequestID":"ws_CO_25112025010813343742839094","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKPODB45E1"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251125010822},{"Name":"PhoneNumber","Value":254742839094}]}}}}
+
